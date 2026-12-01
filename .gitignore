@@ -1,0 +1,21 @@
+# Configuration locale (identifiants de base de données et clés secrètes)
+public/wp-config.php
+
+# Fichiers générés automatiquement / temporaires
+public/wp-content/upgrade/
+public/wp-content/cache/
+public/wp-content/uploads/wpforms/cache/
+public/wp-content/debug.log
+public/local-xdebuginfo.php
+*.log
+
+# Ancienne sauvegarde automatique de Local (remplacée par sql/give-back-charity.sql)
+sql/local.sql
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fichier généré par Local (chemins propres à ce PC)
+.envrc
